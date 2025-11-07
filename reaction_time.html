@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reaction Time Test</title>
+  <style>
+    body {
+      font-family: 'Ariel', sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    #result-screen, #game-screen{
+      display: none;
+    }
+
+    button {
+      padding: 12px 24px;
+      background-color: #420d65;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #e1e114;
+    }
+
+    #reaction-area {
+      margin: 50px auto;
+      width: 600px;
+      height: 400px;
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 15px;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="start-screen">
+    <h1>⚡ Welcome to the Reaction Time Test ⚡</h1>
+    <p>Test how fast your brain reacts to visual cues!</p>
+    <button onclick="startGame()">Start</button>
+  </div>
+
+  <div id="game-screen">
+    <h2>Wait for the screen to turn <span style="color:#00ff7f;">green</span>...</h2>
+    <div id="reaction-area" onclick="recordReaction()">Wait for green...</div>
+  </div>
+
+  <div id="result-screen">
+    <h2>Your reaction time: <span id="reaction-time"></span> ms</h2>
+    <button onclick="playAgain()">Play Again</button>
+    <button onclick="exitToHome()">Exit</button>
+  </div>
+
+ 
+  <script src="script.js"></script>
+</body>
+</html>
